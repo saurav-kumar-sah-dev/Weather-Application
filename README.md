@@ -6,28 +6,27 @@ Supports **city, village, and PIN code searches**, displays **temperature in Cel
 ---
 
 ## 🚀 Features
-- 🌍 Real-time weather updates  
-- 📍 Search by **City / Village / PIN code**  
-- 🌡️ Temperature in **°C**  
-- 💨 Wind speed in **km/h**  
-- 🎨 Modern & responsive UI  
-- ⚡ Powered by **OpenWeather API**
+- 🌍 Search weather by **city, village, or pin code**
+- 🌡️ Displays **temperature in Celsius**
+- 💨 Wind speed in **km/h**
+- 📍 Accurate results for even small locations
+- 🎨 Clean & modern **UI design**
 
 ---
 
 ## 🛠️ Tech Stack
-- **React.js** ⚛️
-- **Axios** 🌐
-- **OpenWeather API** ⛅
-- **CSS3** 🎨
+- **React.js**
+- **OpenWeather API**
+- **CSS3** (Custom styling)
+- **Axios** for API calls
 
 ---
 
-## 📦 Installation
+## 📦 Installation & Setup
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/Weather-Application.git
+git clone https://github.com/saurav-kumar-sah-dev/Weather-Application.git
 
 # Navigate into the project folder
 cd Weather-Application
@@ -35,5 +34,5 @@ cd Weather-Application
 # Install dependencies
 npm install
 
-# Start the app
+# Start the development server
 npm start
